@@ -19,11 +19,13 @@ You probably will need to take care of travelling yourself unless we find additi
 
 Name               | Arrival            | Departure          | need acc? | Notes
 :----------------- | ------------------ | ------------------ |:---------:| --------------------------
-Christian Müller   | 15/09/21 (morning) | 15/09/26 (evening) |     X     | <- will try to change that
-Karsten Dambekalns | 15/09/21 (noonish) | 15/09/26 (noonish) |     X     |
-Rens Admiraal      | 15/09/21 (noonish) | 15/09/26 (noonish) |     X     | <- will try to change that
-Gerhard Boden      | 15/09/20 (evening) | 15/09/23 (noonish) |     X     |
-Alex Frühwirth     | 15/09/20 (evening) | 15/09/23 (noonish) |     X     |
+Christian Müller   | 15/09/21 (morning) | 15/09/26 (evening) |     Y     | <- will try to change that
+Karsten Dambekalns | 15/09/21 (noonish) | 15/09/26 (noonish) |     Y     |
+Rens Admiraal      | 15/09/21 (noonish) | 15/09/26 (noonish) |     Y     | <- will try to change that
+Gerhard Boden      | 15/09/20 (evening) | 15/09/23 (noonish) |     Y     |
+Alex Frühwirth     | 15/09/20 (evening) | 15/09/23 (noonish) |     Y     |
+
+Need acc? => Do you need sponsored accommodation Y(es)/N(o)
 
 ***
 ### Topics
