@@ -26,6 +26,7 @@ Alex Frühwirth     | 15/09/20 (evening) | 15/09/23 (noonish) |     Y     |
 Johannes Steu      | 15/09/20 (evening) | 15/09/25 (evening) |     N     | 
 Hans Höchtl        | 15/09/20 (evening) | 15/09/25 (evening) |     Y     | 
 Aske Ertmann       | 15/09/21 (morning) | 15/09/26 (evening) |    (Y)    | <- can arrange something else
+Veikko Skurnik     | 15/09/21 (morning) | 15/09/24 (evening?)|     Y     | 
 *Your name*        | *arriving when*    | *leaving when*     | *see below*|
 
 Need acc? => Do you need sponsored accommodation Y(es)/N(o)
