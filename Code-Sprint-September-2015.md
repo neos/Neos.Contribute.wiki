@@ -23,6 +23,7 @@ Karsten Dambekalns | 15/09/21 (noonish) | 15/09/26 (noonish) |     Y     |
 Rens Admiraal      | 15/09/21 (noonish) | 15/09/26 (noonish) |     Y     | <- will try to change that
 Gerhard Boden      | 15/09/20 (evening) | 15/09/23 (noonish) |     Y     |
 Alex Frühwirth     | 15/09/20 (evening) | 15/09/23 (noonish) |     Y     |
+Johannes Steu      | 15/09/29 (evening) | 15/09/25 (evening) |     N     | 
 *Your name*        | *arriving when*    | *leaving when*     | *see below*|
 
 Need acc? => Do you need sponsored accommodation Y(es)/N(o)
