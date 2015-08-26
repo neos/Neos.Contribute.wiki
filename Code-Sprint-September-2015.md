@@ -42,7 +42,7 @@ Need acc? => Do you need sponsored accommodation Y(es)/N(o)
 ***
 ### Sponsoring
 
-DE-CIX sponsors the Meeting Center (with drinks) and organises breakfast and lunch for us on top there is a budget for accommodation (or anything else basically) which for now would go into the above mentioned rooms.
+DE-CIX sponsors the Meeting Center (with drinks) and organises breakfast and lunch for us. On top they threw in a budget for accommodation (or anything else basically) which for now would go into the above mentioned rooms.
 
 More sponsoring would be awesome, we probably don't have enough sponsored rooms, travel expenses need to be payed and people need to have dinner (and maybe a beer or cocktail after the hard work). If you would be up for sponsoring anything please sent a mail to hello@neos.io :)
 
