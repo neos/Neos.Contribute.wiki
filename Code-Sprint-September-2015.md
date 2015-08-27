@@ -53,3 +53,5 @@ More sponsoring would be awesome, we probably don't have enough sponsored rooms,
 ### Social stuff
 
 We might plan some "social event" during the week but we have no sponsoring so far so it might be up to personal expense. As the group is quite big the options will be limited but we could probably do laser tagging for example.
+
+Laser tag: http://www.lasertag-deutschland.com/en/frankfurt-east/
