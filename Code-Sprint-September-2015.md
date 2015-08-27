@@ -21,8 +21,8 @@ Name               | Arrival            | Departure          | need acc? | Notes
 Christian Müller   | 15/09/21 (morning) | 15/09/26 (evening) |     Y     | <- will try to change that
 Karsten Dambekalns | 15/09/21 (noonish) | 15/09/26 (noonish) |     Y     |
 Rens Admiraal      | 15/09/21 (noonish) | 15/09/26 (noonish) |     Y     | <- will try to change that
-Gerhard Boden      | 15/09/20 (evening) | 15/09/23 (noonish) |     Y     |
-Alex Frühwirth     | 15/09/20 (evening) | 15/09/23 (noonish) |     Y     |
+Gerhard Boden      | 15/09/20 (evening) | 15/09/23 (afternoon) |     Y     |
+Alex Frühwirth     | 15/09/20 (evening) | 15/09/23 (afternoon) |     Y     |
 Johannes Steu      | 15/09/20 (evening) | 15/09/25 (evening) |     N     | 
 Hans Höchtl        | 15/09/20 (evening) | 15/09/25 (evening) |     Y     | 
 Aske Ertmann       | 15/09/21 (morning) | 15/09/26 (evening) |    (Y)    | <- can arrange something else
