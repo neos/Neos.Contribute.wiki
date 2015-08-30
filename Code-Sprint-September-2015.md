@@ -27,6 +27,7 @@ Johannes Steu      | 15/09/20 (evening) | 15/09/25 (evening) |     N     |
 Hans Höchtl        | 15/09/20 (evening) | 15/09/25 (evening) |     Y     | 
 Aske Ertmann       | 15/09/21 (morning) | 15/09/26 (evening) |    (Y)    | <- can arrange something else
 Veikko Skurnik     | 15/09/21 (morning) | 15/09/25 (noonish) |     Y     | 
+Daniel Lienert    | 15/09/21 (morning) | 15/09/23 (evening) |     (Y)   | I plan to stay till wednesday at least - not sure yet about thu / fri  
 *Your name*        | *arriving when*    | *leaving when*     | *see below*|
 
 Need acc? => Do you need sponsored accommodation Y(es)/N(o)
