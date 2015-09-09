@@ -1,1 +1,1 @@
-MOVED TO: https://github.com/neos/neos-project/wiki/Code-Sprint-September-2015
+MOVED TO: https://github.com/neos/neos-project/wiki/Sprint-September-2015
